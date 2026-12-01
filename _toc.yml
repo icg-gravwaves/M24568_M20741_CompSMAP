@@ -150,7 +150,8 @@ chapters:
   sections:
     - file: lecture_9/Part_1_Introduction.ipynb
     - file: lecture_9/Part_2_Numerical_Integration_rectangle_rule.ipynb
-    #    - file: lecture_9/Part_2_Numerical_integration_rectangle_rule_SOLUTIONS.ipynb
+    - file: lecture_9/Part_2_Numerical_integration_rectangle_rule_SOLUTIONS.ipynb
     - file: lecture_9/Part_3_Numerical_Integration_trapezium_rule.ipynb
-    #    - file: lecture_9/Part_3_Numerical_integration_trapezium_rule_SOLUTIONS.ipynb
+    - file: lecture_9/Part_3_Numerical_integration_trapezium_rule_SOLUTIONS.ipynb
     - file: lecture_9/Part_4_Numerical_Integration_Simpsons_rule.ipynb
+    - file: lecture_9/Part_4_Numerical_Integration_Simpsons_rule_SOLUTIONS.ipynb
